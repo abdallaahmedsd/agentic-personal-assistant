@@ -14,7 +14,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 
 ### Backend (Node.js/Express)
 - **Server**: Express.js API server with CORS and file upload support
-- **Agent**: LangChain ReAct agent with OpenAI GPT-4o
+- **Agent**: LangChain ReAct agent with Groq Llama 3.3 70B
 - **Vector Database**: Pinecone for document storage and similarity search
 - **Embeddings**: Pinecone-hosted `llama-text-embed-v2` model
 - **Observability**: LangSmith for tracing and monitoring
@@ -30,7 +30,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 - Node.js (v18 or higher)
 - npm or yarn
 - Pinecone account with index created
-- OpenAI API key
+- Groq API key ([console.groq.com](https://console.groq.com))
 - LangSmith account (optional, for observability)
 
 ## 🛠️ Setup
@@ -53,8 +53,8 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 
    Edit `.env` with your API keys:
    ```env
-   # LLM
-   OPENAI_API_KEY=your_openai_api_key
+   # LLM (Groq)
+   GROQ_API_KEY=your_groq_api_key
    
    # Vector DB (Pinecone)
    PINECONE_API_KEY=your_pinecone_api_key
@@ -169,7 +169,7 @@ agentic-personal-assistant/
 
 - **Backend**: Node.js, Express.js, Multer
 - **Frontend**: React, Vite
-- **AI/ML**: LangChain, OpenAI GPT-4o
+- **AI/ML**: LangChain, Groq Llama 3.3 70B
 - **Vector DB**: Pinecone
 - **Observability**: LangSmith
 - **Development**: Concurrently, ESLint
